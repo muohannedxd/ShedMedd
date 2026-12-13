@@ -34,7 +34,7 @@ flowchart LR
     E[Firebase Cloud Messaging] -->|notifications| A
 ```
 
-## ## Engineering Decisions and Reflection
+## Engineering Decisions and Reflection
 
 The main architectural decision is using Firebase instead of developing and maintaining a custom backend.
 
