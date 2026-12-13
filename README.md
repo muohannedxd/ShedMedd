@@ -20,7 +20,7 @@ The application follows a client-server architecture and is built with Flutter, 
 - On the frontend, we use Flutter and Dart, with GetX for state management. 
 - For backend services, we rely on Firebase Authentication for user identity, Cloud Firestore for structured app data, Firebase Storage for media files, and Firebase Cloud Messaging for notifications.
 
-The application communicates with these services through their respective SDKs, rather than relying on a separately developed backend server.
+The app talks to these services through their SDKs, rather than relying on a separately developed backend server.
 
 ## Technologies
 
