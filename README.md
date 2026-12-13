@@ -1,2 +1,34 @@
-### shedmedd
-A secondhand and thrifting marketplace
+# ShedMedd
+A cross-platform marketplace designed to connect people buying and selling secondhand products.
+
+
+The challenge was to build a mobile experience supporting user accounts, product-related data and media, and communication (chatting) between users. Most importantly, it involved studying the traits of Algerian customers.
+
+The application follows a client-server architecture and is built with Flutter, integrating Firebase services. 
+
+- On the frontend, we use Flutter and Dart, with GetX for state management. 
+- For backend services, we rely on Firebase Authentication for user identity, Cloud Firestore for structured app data, Firebase Storage for media files, and Firebase Cloud Messaging for notifications.
+
+The application communicates with these services through their respective SDKs, rather than relying on a separately developed backend server.
+
+## Technologies
+
+The full list of dependencies can be found in [`pubspec.yaml`](./pubspec.yaml).
+
+- Flutter / Dart
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage
+- Firebase Cloud Messaging
+- Google Sign-In
+- GetX for state management
+
+The main architectural decision is using Firebase instead of developing and maintaining a custom backend.
+## Trade-offs and Reflection
+
+- **Firebase** accelerates development, but introduces vendor dependency.
+- **Firestore** simplifies real-time data synchronization, but requires careful data modelling and query planning.
+- **GetX** reduces boilerplate, but introduces framework-specific architectural conventions.
+- **Cloud Storage** simplifies image management, but introduces storage and bandwidth costs.
+
+### By the way, ShedMedd is an Algerian world that means take (shed) and give (medd)
