@@ -1,6 +1,17 @@
 # ShedMedd
 A cross-platform marketplace designed to connect people buying and selling secondhand products.
 
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![GetX](https://img.shields.io/badge/State-GetX-8A2BE2)
+ 
+</div>
+ 
+---
+ 
+
+
 
 The challenge was to build a mobile experience supporting user accounts, product-related data and media, and communication (chatting) between users. Most importantly, it involved studying the traits of Algerian customers.
 
