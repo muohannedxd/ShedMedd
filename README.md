@@ -34,18 +34,6 @@ flowchart LR
     E[Firebase Cloud Messaging] -->|notifications| A
 ```
 
-## Technologies
-
-The full list of dependencies can be found in [`pubspec.yaml`](./pubspec.yaml).
-
-- Flutter / Dart
-- Firebase Authentication
-- Cloud Firestore
-- Firebase Storage
-- Firebase Cloud Messaging
-- Google Sign-In
-- GetX for state management
-
 ## ## Engineering Decisions and Reflection
 
 The main architectural decision is using Firebase instead of developing and maintaining a custom backend.
