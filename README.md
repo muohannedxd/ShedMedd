@@ -22,6 +22,18 @@ The application follows a client-server architecture and is built with Flutter, 
 
 The app talks to these services through their SDKs, rather than relying on a separately developed backend server.
 
+
+
+## Architecture
+ 
+```mermaid
+flowchart LR
+    A["Flutter app<br/>Dart + GetX"] -->|SDK| B[Firebase Authentication<br/>+ Google Sign-In]
+    A -->|SDK| C[Cloud Firestore<br/>structured data]
+    A -->|SDK| D[Firebase Storage<br/>media files]
+    E[Firebase Cloud Messaging] -->|notifications| A
+```
+
 ## Technologies
 
 The full list of dependencies can be found in [`pubspec.yaml`](./pubspec.yaml).
@@ -34,8 +46,9 @@ The full list of dependencies can be found in [`pubspec.yaml`](./pubspec.yaml).
 - Google Sign-In
 - GetX for state management
 
+## ## Engineering Decisions and Reflection
+
 The main architectural decision is using Firebase instead of developing and maintaining a custom backend.
-## Trade-offs and Reflection
 
 - **Firebase** accelerates development, but introduces vendor dependency.
 - **Firestore** simplifies real-time data synchronization, but requires careful data modelling and query planning.
